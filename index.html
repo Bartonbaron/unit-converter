@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div id="main-frame">
+        <div id="top-section">
+            <p id="app-name">Metric/Imperial Unit Conversion</p>
+            <div id="value-section">
+                <input id="input-box" type="text">
+            </div>
+            <button id="convert-btn">Convert</button>
+        </div>
+        <div id="bottom-section">
+            <div class="convertion-section">
+                <p class="metrics-label">Length (Meter/Feet)</p>
+                <p class="results" id="length-el"></p>
+            </div>
+            <div class="convertion-section">
+                <p class="metrics-label">Volume (Liters/Gallons)</p>
+                <p class="results" id="volume-el"></p>
+            </div>
+            <div class="convertion-section">
+                <p class="metrics-label">Mass (Kilograms/Pounds)</p>
+                <p class="results" id="mass-el"></p>
+            </div>
+        </div>
+    </div>
+    <p id="message-label"></p>
+    <script src="index.js"></script>
+</body>
+
+</html>
